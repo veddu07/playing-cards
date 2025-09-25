@@ -1,0 +1,229 @@
+body{
+    background-color: green;
+}
+.card1{
+    height: 13rem;
+    width: 8rem;
+    border-radius: 0.7rem;
+    background-color: white;
+}
+.a1{
+    position: absolute;
+    color: red;
+    top: 0.6rem;
+    left: 0.8rem;
+    font-size: 1.5rem;
+}
+.a2{
+    position: absolute;
+    color: red;
+    top: 11.7rem;
+    left: 7.2rem;
+    font-size: 1.5rem;
+     transform: rotate(180deg);
+}
+.circle1{
+    left: 2rem;
+    top: 4rem;
+    height: 2.6rem;
+    width: 2.6rem;
+    position: absolute;
+    border-radius: 2rem;
+    background-color: red;
+    
+}
+.circle2{ 
+     left:4rem;
+    top: 4rem;
+    height: 2.6rem;
+    width: 2.6rem;
+    position: absolute;
+    border-radius: 2rem;
+    background-color: red;
+    
+
+}
+.triangle{
+    top: 6rem;
+    left: 2.1rem;
+    height:0;
+    width: 0;
+    border-left: 2.3rem solid white;
+    border-right: 2rem solid white;
+    border-top: 2.4rem solid red;
+    background-color: red;
+    position: absolute;
+}
+
+.card2{
+    height: 13rem;
+    width: 8rem;
+    border-radius: 0.7rem;
+    background-color: white;
+    position: absolute;
+    top: 0.6rem;
+    left: 11rem;
+   
+}
+.c2a1{
+    position: absolute;
+    color: red;
+    top: 0.1rem;
+    left: 0.3rem;
+    font-size: 1.5rem;
+}
+.c2a2{
+    position: absolute;
+    color: red;
+    top: 11.3rem;
+    left: 6.6rem;
+    font-size: 1.5rem;
+    transform: rotate(180deg);
+}
+.triangle1{
+    position: absolute;
+    background-color: red;
+    height: 0;
+    width: 0;
+    top: 5.6rem;
+    left: 1.4rem;
+    border-left: 2.4rem solid white;
+    border-right: 2.4rem solid white;
+    border-top: 2.9rem solid red;
+}
+.triangle2{
+  position: absolute;
+    background-color: red;
+    height: 0;
+    width: 0;
+    top: 3.1rem;
+    left: 1.4rem;
+    border-left: 2.4rem solid white;
+    border-right: 2.4rem solid white;
+    border-bottom: 2.5rem solid red;
+}
+.card3{
+      height: 13rem;
+    width: 8rem;
+    border-radius: 0.7rem;
+    background-color: white;
+    position: absolute;
+    top: 0.6rem;
+    left: 21rem;
+   
+
+}
+.c3a1{
+    position: absolute;
+    top: 0.2rem;
+    left: 0.3rem;
+    font-size: 1.5rem;
+}
+.c3a2{
+    position: absolute;
+    top: 11.4rem;
+    left: 6.8rem;
+    font-size: 1.5rem;
+    transform: rotate(180deg);
+}
+.triangle01{
+  position: absolute;
+    background-color:black;
+    height: 0;
+    width: 0;
+    top: 3.1rem;
+    left: 1.8rem;
+    border-left: 2.4rem solid white;
+    border-right: 2.4rem solid white;
+    border-bottom: 2.5rem solid rgb(9, 9, 9);
+}
+.circle01{
+    left: 1.7rem;
+    top: 5rem;
+    height: 2.8rem;
+    width: 2.8rem;
+    position: absolute;
+    border-radius: 2rem;
+    background-color:black;
+    
+}
+.circle02{ 
+     left:4rem;
+    top: 5rem;
+    height: 2.8rem;
+    width: 2.8rem;
+    position: absolute;
+    border-radius: 2rem;
+    background-color: black;
+}
+.triangle02{
+  position: absolute;
+    background-color:black;
+    height: 0;
+    width: 0;
+    top: 7.7rem;
+    left: 3.7rem;
+    border-left: 0.5rem solid white;
+    border-right: 0.5rem solid white;
+    border-bottom: 1rem solid black;
+}
+.card4{
+     height: 13rem;
+    width: 8rem;
+    border-radius: 0.7rem;
+    background-color: white;
+    position: absolute;
+    top: 0.6rem;
+    left: 31rem;
+}
+.c4a1{
+    position: absolute;
+    top: 0.2rem;
+    left: 0.3rem;
+    font-size: 1.5rem;
+}
+.c4a2{
+    position: absolute;
+    top: 11.3rem;
+    left: 6.7rem;
+    font-size: 1.5rem;
+    transform: rotate(180deg);
+}
+.circle001{
+     left: 2.7rem;
+    top: 3rem;
+    height: 2.6rem;
+    width: 2.6rem;
+    position: absolute;
+    border-radius: 2rem;
+    background-color: black;
+}
+.circle002{
+     left: 3.8rem;
+    top: 4.5rem;
+    height: 2.6rem;
+    width: 2.6rem;
+    position: absolute;
+    border-radius: 2rem;
+    background-color: black;
+}
+.circle003{
+     left: 1.5rem;
+    top: 4.5rem;
+    height: 2.6rem;
+    width: 2.6rem;
+    position: absolute;
+    border-radius: 2rem;
+    background-color: black;
+}
+.triangle001{
+  position: absolute;
+    background-color:black;
+    height: 0;
+    width: 0;
+    top: 7rem;
+    left: 3.5rem;
+    border-left: 0.5rem solid white;
+    border-right: 0.5rem solid white;
+    border-bottom: 1rem solid black;
+}
